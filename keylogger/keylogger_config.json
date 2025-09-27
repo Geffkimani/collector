@@ -1,0 +1,13 @@
+{
+  "c2_server": "127.0.0.1",
+  "c2_port": 4444,
+  "encryption_key": "change_this_to_32_character_long_key",
+  "batch_size": 20,
+  "flush_interval": 30,
+  "stealth_mode": true,
+  "persistence": true,
+  "obfuscation_level": 2,
+  "exfiltration_methods": ["tcp", "http"],
+  "max_retries": 5,
+  "retry_delay": 15
+}
